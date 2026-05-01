@@ -1,0 +1,56 @@
+/* Ensure the dropdown is correctly aligned */
+.nav-item .dropdown-menu {
+    margin-top: 10px; /* Adjust the dropdown position */
+    min-width: 200px; /* Ensure sufficient width */
+    padding: 0.5rem 1rem; /* Add padding inside the dropdown */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+/* Align dropdown items properly */
+.dropdown-item {
+    color: #333;
+    padding: 0.5rem 1rem;
+    font-size: 14px;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa; /* Slight background change on hover */
+}
+
+/* Light Mode */
+.pagination-lg .page-link {
+    font-size: 1.25rem; /* Daha büyük font boyutu */
+    padding: 0.75rem 1.25rem; /* Daha büyük padding */
+    color: #007bff; /* Sayfa link rengi */
+}
+
+.pagination-lg .page-item.active .page-link {
+    background-color: #007bff; /* Aktif sayfa rengi */
+    border-color: #007bff; /* Aktif sayfa kenar rengi */
+    color: white; /* Aktif sayfa yazı rengi */
+}
+
+.pagination-lg .page-link:hover {
+    background-color: #e9ecef; /* Hover arka plan rengi */
+    border-color: #dee2e6; /* Hover kenar rengi */
+}
+
+/* Dark Mode */
+body.active-dark-mode .pagination-lg .page-link {
+    font-size: 1.25rem; /* Daha büyük font boyutu */
+    padding: 0.75rem 1.25rem; /* Daha büyük padding */
+    color: #66b2ff; /* Dark mode sayfa link rengi */
+    background-color: #333333; /* Dark mode arka plan rengi */
+    border: 1px solid #444444; /* Dark mode kenar rengi */
+}
+
+body.active-dark-mode .pagination-lg .page-item.active .page-link {
+    background-color: #0056b3; /* Dark mode aktif sayfa rengi */
+    border-color: #0056b3; /* Dark mode aktif sayfa kenar rengi */
+    color: white; /* Dark mode aktif sayfa yazı rengi */
+}
+
+body.active-dark-mode .pagination-lg .page-link:hover {
+    background-color: #444444; /* Dark mode hover arka plan rengi */
+    border-color: #555555; /* Dark mode hover kenar rengi */
+}
